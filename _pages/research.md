@@ -11,8 +11,7 @@ author_profile: true
 
 ## **Publications:**
 
-\* := Equal Contribution <br>
-<sup>†</sup> := First Author(s) <br>
+\* := First or co-first author(s) <br>
 <u>Underline</u> := Myself <br>
 ⭐ := Selected work (what I am personally most excited about)
 
