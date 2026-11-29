@@ -13,7 +13,8 @@ author_profile: true
 
 \* := Equal Contribution <br>
 <sup>†</sup> := First Author(s) <br>
-<u>Underline</u> := Myself
+<u>Underline</u> := Myself <br>
+⭐ := Selected work (what I am personally most excited about)
 
 {% include publication-list.html %}
 

@@ -34,15 +34,21 @@ redirect_from:
 
 ## **CV:**
 
-📃 You can access my resume/CV [**here**](https://maxtanhk.com/files/Resume-AIS.pdf) (AI Safety) and [**here**](https://maxtanhk.com/files/Resume.pdf) (General). (Updated Oct 2026.)
+📃 You can access my resume/CV [**here**](https://maxtanhk.com/files/Resume-AIS.pdf) (AI Safety) and [**here**](https://maxtanhk.com/files/Resume.pdf) (General). (Updated Nov 2026.)
 
 ☕ I am currently located in SF/Bay Area, so feel free to reach out for a coffee chat!
+
+<img src="/images/mats.png"
+     alt="MATS"
+     width="28"
+     height="28"
+     loading="lazy"/> I will be joining [MATS 12.0](https://www.matsprogram.org/) (Winter 2027), working with [Sydney Von Arx](https://x.com/SydneyVonArx)!
 
 <img src="/images/spar.svg"
      alt="SPAR"
      width="28"
      height="28"
-     loading="lazy"/> I'm mentoring two SPAR projects with [David Williams-King](https://ca.linkedin.com/in/david-williams-king) and [Linh Le](https://www.linkedin.com/in/lizliz2626/) in Fall 2026! 
+     loading="lazy"/> I'm mentoring two SPAR projects with [David Williams-King](https://ca.linkedin.com/in/david-williams-king) and [Linh Le](https://www.linkedin.com/in/lizliz2626/) in Fall 2026!
 Project details: 
 - [Model Organisms and Interpretability for Scheming](https://sparai.org/projects/f26/rec8h4EE5tioWPoGA) and 
 - [Modeling and Detecting Unspoken Collusion (Schelling Point, Tacit, and Acausal)](https://sparai.org/projects/f26/recMpvlAH5wPRp4Mj).

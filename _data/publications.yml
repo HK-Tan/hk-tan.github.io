@@ -1,9 +1,81 @@
 # Publications shown on /research/, newest first.
-# Fields: title, org (optional: icon, alt, text), authors, venue, tags, links (optional).
+# Fields: title, selected (optional), org (optional: icon, alt, text), authors, venue, tags, links (optional).
+# selected: true marks a paper with a star and puts it under the "Selected" filter chip.
 # authors / venue / org.text / links are Markdown. Tags are the detailed topic
 # labels shown under each paper; _data/tag_groups.yml maps them to filter chips.
 
+- title: 'More Copies, More Collusion: Understanding Schelling Point Collusion in LLM Swarms'
+  selected: true
+  org:
+    icon: /images/spar.svg
+    alt: SPAR
+    text: 'Work done with the [SPAR](https://sparai.org/) fellows I mentor ([Fall 2026 project](https://sparai.org/projects/f26/recMpvlAH5wPRp4Mj)).'
+  authors: '<u>Hong Kiat Tan</u><sup>\*†</sup>, Alexander Olhava<sup>\*†</sup>, Yosra Kazemi<sup>\*†</sup>, Marcin Podhajski<sup>\*†</sup>, Nicole Tang, My Chiffon Nguyen, Cedric Lam, Jorge Roldan, Mudit Mangal, Karan Verma, Astha Mehta, [David Williams-King](https://www.linkedin.com/in/david-williams-king/), [Linh Le](https://www.linkedin.com/in/lizliz2626/).'
+  venue: 'Submitted.'
+  tags: [Multi-agent Systems, Collusion, AI Safety, LLMs]
+  links:
+    - '🐝 [GitHub Repo](https://github.com/LidaSafety/schelling-swarms).'
+
+# --- Six more SPAR papers, held back until accepted. To publish one: fill in the
+# --- authors line (underline yourself as <u>Hong Kiat Tan</u>), set the venue,
+# --- uncomment, and move it to its place in the list.
+
+# - title: 'Evaluating Activation Oracles as Multi-Agent Monitors for Collusion'
+#   org:
+#     icon: /images/spar.svg
+#     alt: SPAR
+#     text: 'Work done with the [SPAR](https://sparai.org/) fellows I mentor ([Fall 2026 project](https://sparai.org/projects/f26/recMpvlAH5wPRp4Mj)).'
+#   authors: 'TODO'
+#   venue: 'Submitted.'
+#   tags: [Multi-agent Systems, Collusion, Monitoring, AI Safety, LLMs]
+
+# - title: 'Secrets in the Workspace: Training-Free White-Box Audits of Colluding Agents'
+#   org:
+#     icon: /images/spar.svg
+#     alt: SPAR
+#     text: 'Work done with the [SPAR](https://sparai.org/) fellows I mentor ([Fall 2026 project](https://sparai.org/projects/f26/recMpvlAH5wPRp4Mj)).'
+#   authors: 'TODO'
+#   venue: 'Submitted.'
+#   tags: [Multi-agent Systems, Collusion, Monitoring, AI Safety, LLMs]
+
+# - title: 'What Do Collusion Monitors Detect in LLM Agents?'
+#   org:
+#     icon: /images/spar.svg
+#     alt: SPAR
+#     text: 'Work done with the [SPAR](https://sparai.org/) fellows I mentor ([Fall 2026 project](https://sparai.org/projects/f26/recMpvlAH5wPRp4Mj)).'
+#   authors: 'TODO'
+#   venue: 'Submitted.'
+#   tags: [Multi-agent Systems, Collusion, Monitoring, AI Safety, LLMs]
+
+# - title: 'Coordination in the Open: How LLM Colluders Without a Private Channel Act, Find Each Other and Converge'
+#   org:
+#     icon: /images/spar.svg
+#     alt: SPAR
+#     text: 'Work done with the [SPAR](https://sparai.org/) fellows I mentor ([Fall 2026 project](https://sparai.org/projects/f26/recMpvlAH5wPRp4Mj)).'
+#   authors: 'TODO'
+#   venue: 'Submitted.'
+#   tags: [Multi-agent Systems, Collusion, AI Safety, LLMs]
+
+# - title: 'A Difference-in-Differences Analysis of Training-Cue Sensitivity in Alignment Faking Model Organisms'
+#   org:
+#     icon: /images/spar.svg
+#     alt: SPAR
+#     text: 'Work done with the [SPAR](https://sparai.org/) fellows I mentor ([Fall 2026 project](https://sparai.org/projects/f26/rec8h4EE5tioWPoGA)).'
+#   authors: 'TODO'
+#   venue: 'Submitted.'
+#   tags: [Model Organisms, Alignment Faking, AI Safety, LLMs]
+
+# - title: 'From Beliefs to Behavior: Introspective Synthetic Document Fine-Tuning Induces Generalizable Evaluation-Conditioned Sandbagging'
+#   org:
+#     icon: /images/spar.svg
+#     alt: SPAR
+#     text: 'Work done with the [SPAR](https://sparai.org/) fellows I mentor ([Fall 2026 project](https://sparai.org/projects/f26/rec8h4EE5tioWPoGA)).'
+#   authors: 'TODO'
+#   venue: 'Submitted.'
+#   tags: [Model Organisms, Sandbagging, AI Safety, LLMs]
+
 - title: 'Activation Flow: Manufacturing Activations for Steering'
+  selected: true
   authors: '<u>Hong Kiat Tan</u><sup>†</sup>, [Linh Le](https://www.linkedin.com/in/lizliz2626/), [David Williams-King](https://www.linkedin.com/in/david-williams-king/)'
   venue: 'Accepted at [*NeurIPS 2026 NeurReps Workshop*](https://www.neurreps.org/) & Submitted. Full version: [arXiv:2609.32530 (2026).](https://arxiv.org/abs/2609.32530)'
   tags: [Interpretability, Differential Geometry & Topology, ODEs, Numerical Analysis, AI Safety, LLMs]

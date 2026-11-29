@@ -1,16 +1,12 @@
 # Filter chips on /research/. "All" always sits alone on the first row.
 # row: which row the chip goes on (2, 3, ...); chips keep this file's order within a row.
-# id: used in the URL, e.g. /research/#interp-and-ai-safety
+# id: used in the URL, e.g. /research/#ai-safety
 # tip: shown on hover
 chips:
-  - id: interp-and-ai-safety
+  - id: ai-safety
     row: 2
-    label: Interpretability & AI Safety
-    tip: Mechanistic interpretability, alignment, sandbagging, steering
-  - id: llms-agents
-    row: 2
-    label: LLMs & Agents
-    tip: Large language models and multi-agent systems
+    label: AI Safety & Interpretability
+    tip: AI safety, interpretability, multi-agent collusion, model organisms, steering
   - id: geometry
     row: 2
     label: Differential Geometry & Topology
@@ -38,10 +34,10 @@ chips:
 # Detailed tag (as written under a paper in publications.yml) -> chip id.
 # A detailed tag not listed here is still shown under the paper, it just has no chip.
 tag_to_chip:
-  Interpretability: interp-and-ai-safety
-  AI Safety: interp-and-ai-safety
-  LLMs: llms-agents
-  Multi-agent Systems: llms-agents
+  Interpretability: ai-safety
+  AI Safety: ai-safety
+  Model Organisms: ai-safety
+  Monitoring: ai-safety
   Causality: causality
   Causal Machine Learning: causality
   Statistics: statistics

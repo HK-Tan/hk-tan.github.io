@@ -38,7 +38,7 @@
       if (!p.hidden) shown++;
     });
     status.textContent = id === "all" ? "" :
-      "Showing " + shown + " of " + pubs.length + " papers tagged " + chip.textContent.replace(/\s*\d+\s*$/, "") + ".";
+      "Showing " + shown + " of " + pubs.length + " papers " + (id === "selected" ? "marked " : "tagged ") + chip.textContent.replace(/\s*\d+\s*$/, "") + ".";
     if (updateHash) {
       var url = location.pathname + location.search + (id === "all" ? "" : "#" + id);
       history.replaceState(null, "", url);

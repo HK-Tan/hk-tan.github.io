@@ -6,6 +6,7 @@
 <div class="pub-filter" role="group" aria-label="Filter publications by topic" hidden>
 <div class="pub-filter__row">
 <button type="button" class="pub-filter__chip" data-chip="all" aria-pressed="true">All <span class="pub-filter__count"></span></button>
+<button type="button" class="pub-filter__chip" data-chip="selected" aria-pressed="false" title="The work I am personally most excited about">⭐ Selected <span class="pub-filter__count"></span></button>
 </div>
 {%- assign rows = groups.chips | group_by: "row" -%}
 {%- for row in rows %}
@@ -24,8 +25,9 @@
 {%- assign c = groups.tag_to_chip[t] -%}
 {%- if c -%}{%- assign chips = chips | append: " " | append: c -%}{%- endif -%}
 {%- endfor %}
+{%- if p.selected -%}{%- assign chips = chips | append: " selected" -%}{%- endif %}
 <div class="pub" data-chips="{{ chips | split: " " | uniq | join: " " }}">
-<p class="pub__title">📜 <strong>{{ p.title }}</strong></p>
+<p class="pub__title">{% if p.selected %}<span title="Selected work">⭐</span>{% else %}📜{% endif %} <strong>{{ p.title }}</strong></p>
 {%- if p.org %}
 <p class="pub__line"><img src="{{ p.org.icon }}" alt="{{ p.org.alt }}" width="28" height="28" loading="lazy"/> {{ p.org.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
 {%- endif %}
