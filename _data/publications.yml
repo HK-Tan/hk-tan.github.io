@@ -4,7 +4,7 @@
 # authors / venue / org.text / links are Markdown. Tags are the detailed topic
 # labels shown under each paper; _data/tag_groups.yml maps them to filter chips.
 
-- title: 'More Copies, More Collusion: Understanding Schelling Point Collusion in LLM Swarms'
+- title: 'More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms'
   selected: true
   org:
     icon: /images/spar.svg
