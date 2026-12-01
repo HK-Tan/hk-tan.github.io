@@ -11,7 +11,7 @@
     alt: SPAR
     text: 'Work done with the [SPAR](https://sparai.org/) fellows I mentor ([Fall 2026 project](https://sparai.org/projects/f26/recMpvlAH5wPRp4Mj)).'
   authors: '<u>Hong Kiat Tan</u><sup>\*</sup>, Alexander Olhava<sup>\*</sup>, Yosra Kazemi<sup>\*</sup>, Marcin Podhajski<sup>\*</sup>, Nicole Tang, My Chiffon Nguyen, Cedric Lam, Jorge Roldan, Mudit Mangal, Karan Verma, Astha Mehta, [David Williams-King](https://www.linkedin.com/in/david-williams-king/), [Linh Le](https://www.linkedin.com/in/lizliz2626/).'
-  venue: 'Submitted.'
+  venue: 'Submitted. [arXiv:2611.39412 (2026).](https://arxiv.org/abs/2611.39412)'
   tags: [Multi-agent Systems, Collusion, AI Safety, LLMs]
   links:
     - '🐝 [GitHub Repo](https://github.com/LidaSafety/schelling-swarms).'
